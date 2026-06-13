@@ -37,6 +37,17 @@
   .subtitle { font-size: clamp(15px, 3.4vw, 24px); color: #9a8ac0; margin-top: 8px; font-weight: 700; }
   @keyframes wiggle { 0%,100%{ transform: rotate(-1.2deg) } 50%{ transform: rotate(1.2deg) } }
 
+  .featured-btn { display: flex; align-items: center; gap: 14px; text-decoration: none;
+    width: min(92vw, 760px); margin: 0 auto 14px; padding: 14px 22px; border-radius: 26px;
+    background: linear-gradient(120deg, #ffd66b, #ff9a62 60%, #ff7eb9);
+    box-shadow: 0 8px 0 rgba(0,0,0,0.12), 0 12px 22px rgba(0,0,0,0.12); color: #fff;
+    transition: transform .08s ease, box-shadow .08s ease; }
+  .featured-btn:active { transform: translateY(5px); box-shadow: 0 3px 0 rgba(0,0,0,0.12); }
+  .featured-btn .fico { font-size: clamp(40px, 12vw, 66px); line-height: 1; animation: wiggle 2s ease-in-out infinite; }
+  .featured-btn .ftxt { display: flex; flex-direction: column; text-align: left; flex: 1; }
+  .featured-btn .ftxt b { font-size: clamp(18px, 5vw, 30px); font-weight: 900; }
+  .featured-btn .ftxt small { font-size: clamp(12px, 3.2vw, 17px); opacity: .95; font-weight: 700; }
+  .featured-btn .fgo { font-size: clamp(20px, 5vw, 30px); opacity: .9; }
   .menu { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(10px, 2.4vw, 22px);
     width: min(92vw, 760px); }
   .game-btn {
@@ -120,6 +131,11 @@
       <div class="title">연아의 놀이터</div>
       <div class="subtitle">💖 우리 똑똑한 연아 어떤 놀이 할까? 💖</div>
     </div>
+    <a class="featured-btn" href="cat.html">
+      <span class="fico">🐱</span>
+      <span class="ftxt"><b>고양이 키우기</b><small>밥 주고 놀아주고 키워요!</small></span>
+      <span class="fgo">▶</span>
+    </a>
     <div class="menu">
       <button class="game-btn g1" data-game="balloons"><span class="ico">🎈</span><span>풍선 팡팡</span></button>
       <button class="game-btn g2" data-game="zoo"><span class="ico">🐶</span><span>동물 친구</span></button>
